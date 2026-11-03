@@ -9,6 +9,7 @@ import Dashboard from "./pages/Dashboard";
 import DashboardLayout from "./layouts/DashboardLayout";
 import Notfound404 from "./pages/Notfound404";
 import ProtectedRoute from "./components/ProtectedRoute";
+import CourseDetails from "./pages/CourseDetails";
 
 const App = () => {
   return (
@@ -19,7 +20,9 @@ const App = () => {
 
         <Route element={<Mainlayout />}>
           <Route path="/" element={<HomePage />} />
+
           <Route path="/courses" element={<CoursesPage />} />
+          <Route path="/courses/:courseId" element={<CourseDetails/>} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         </Route>
 

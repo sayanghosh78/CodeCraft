@@ -62,7 +62,7 @@ const CourseMeta = ({course}) => {
               <IndianRupee width={18} height={18} />
               {course.price}
             </span>
-            <Link className="flex items-center gap-1.5 bg-[#135DFB] rounded-full px-7 py-3 font-semibold text-[16px] text-white">
+            <Link to={course.slug} className="flex items-center gap-1.5 bg-[#135DFB] rounded-full px-7 py-3 font-semibold text-[16px] text-white">
               Details{" "}
               <span>
                 <ArrowRight width={18} height={18} />

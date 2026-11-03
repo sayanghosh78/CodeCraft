@@ -48,8 +48,12 @@ const bottomItems = [
 ];
 
 const Sidebar = ({ user }) => {
+  
   const [collapsed, setCollapsed] = useState(false);
   const [active, setActive] = useState("Dashboard");
+
+  console.log("Sidebar user:", user);
+console.log("User name:", user?.name);
 
   console.log(active);
   return (
@@ -185,13 +189,13 @@ const Sidebar = ({ user }) => {
           `}
         >
           <div
-            className="
-              w-10 h-10 shrink-0 rounded-full bg-green-600
+            className={`
+              w-10 h-10 shrink-0 rounded-full
               flex items-center justify-center
               text-white font-semibold
-            "
+            `}
           >
-            {/* {user?.name?.charAt(0)?.toUpperCase()} */}
+            
             {user?.avatar ? (
               <img
                 src={user.avatar}

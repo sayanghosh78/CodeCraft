@@ -33,6 +33,7 @@ const publicUser = (user) => ({
   id: user._id,
   name: user.name,
   email: user.email,
+  avatar: user.avatar || "",
   role: user.role,
   isEmailVerified: user.isEmailVerified,
 });
@@ -278,12 +279,17 @@ export const googleLogin = async (req, res) => {
         isEmailVerified: true,
         role: role || "student"
       })
-    } else if(!user.googleId){
-      user.googleId = payload.sub;
-      user.isEmailVerified = true;
-      if (!user.avatar) user.avatar = payload.picture;
-      await user.save()
+    } else {
+        if(!user.googleId) {
+          user.googleId = payload.sub
+          user.isEmailVerified = true
+        }
 
+        if (!user.avatar && payload.picture) {
+          user.avatar = payload.picture
+        }
+
+        await user.save()
     }
 
     sendAuthCookie(res,user)
