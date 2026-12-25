@@ -152,8 +152,7 @@ const Signup = () => {
     <div
       className="
         min-h-screen w-full flex items-center justify-center
-        bg-[linear-gradient(rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(to_bottom,#110F1D_0%,#0D0B0E_45%,#0A0907_100%)]
-        bg-[size:80px_80px,80px_80px,100%_100%]
+        bg-[#0b0f17]
         px-5 py-10
       "
     >

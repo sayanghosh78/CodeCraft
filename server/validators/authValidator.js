@@ -1,4 +1,3 @@
-// validators/authValidator.js
 import { z } from "zod";
 
 const emailSchema = z

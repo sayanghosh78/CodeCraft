@@ -149,7 +149,7 @@ const CourseOutcomeComparison = () => {
                 </div>
 
                 {/* AFTER */}
-                <div className="border-t border-white/10 bg-white/[0.04] px-5 py-6 sm:px-8 sm:py-7 lg:border-l lg:border-t-0">
+                <div className="border-t border-white/10 bg-white/4 px-5 py-6 sm:px-8 sm:py-7 lg:border-l lg:border-t-0">
                   <span className="mb-3 block text-xs font-semibold uppercase tracking-[0.2em] text-[#38A4E7] lg:hidden">
                     After
                   </span>

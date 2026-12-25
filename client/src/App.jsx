@@ -10,6 +10,8 @@ import DashboardLayout from "./layouts/DashboardLayout";
 import Notfound404 from "./pages/Notfound404";
 import ProtectedRoute from "./components/ProtectedRoute";
 import CourseDetails from "./pages/CourseDetails";
+import CoursePlayerLayout from "./layouts/CoursePlayerLayout";
+import CoursePlayer from "./pages/CoursePlayer";
 
 const App = () => {
   return (
@@ -24,6 +26,11 @@ const App = () => {
           <Route path="/courses" element={<CoursesPage />} />
           <Route path="/courses/:courseId" element={<CourseDetails/>} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+        </Route>
+
+        {/* Course Route */}
+        <Route element={<CoursePlayerLayout/>}>
+          <Route path="/courseplayer" element={<CoursePlayer/>}/>
         </Route>
 
         {/* Protected routes */}

@@ -71,7 +71,7 @@ const Navbar = () => {
           ${
             isAuthPage || isCoursePage
               ? `fixed top-0 left-0 right-0 z-50 ${
-                  isScrolled ? "bg-[#07090B]/95 shadow-lg" : "bg-transparent"
+                  isScrolled ? "bg-black/60 backdrop-blur-xl shadow-lg" : "bg-transparent"
                 }`
               : "absolute top-0 left-0 right-0 z-50 bg-transparent"
           }
@@ -267,7 +267,7 @@ const Navbar = () => {
                             bg-blue-700
                             border border-[#45454b] 
                             transition-all duration-300
-                            hover:bg-blue-800
+                            hover:bg-white hover:text-black hover:font-bold
                             
                         "
               >
